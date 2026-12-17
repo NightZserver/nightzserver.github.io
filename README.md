@@ -12,7 +12,8 @@ Site e blog dos servidores DayZ NightZ. O GitHub Pages monta o site sozinho a ca
 ---
 title: Título do post
 resumo: Uma frase que aparece nas listas.
-imagem: esseker.jpg
+imagem: esseker-rua.jpg
+alt: O que aparece na foto
 date: 2026-12-20 12:00:00 -0300
 ---
 Texto aqui. Linha em branco separa parágrafos.
@@ -22,7 +23,7 @@ Texto aqui. Linha em branco separa parágrafos.
 - item de lista
 ```
 
-Imagens prontas: `capa.jpg`, `bots.jpg`, `hero-noite.jpg`, `chernarus.jpg`, `namalsk.jpg`, `namalsk-usina.jpg`, `esseker.jpg`.
+Imagens prontas: `capa.jpg`, `bots.jpg`, `arsenal.jpg`, `chernarus-vila.jpg`, `namalsk-gelo.jpg`, `esseker-rua.jpg`.
 Para usar um print seu, envie para `assets/img` e escreva o nome do arquivo em `imagem`.
 
 ## Outros ajustes
@@ -32,6 +33,6 @@ Para usar um print seu, envie para `assets/img` e escreva o nome do arquivo em `
 | Link do Discord | `discord_url` em `_config.yml` |
 | IP, vagas e textos dos mapas | `_data/servidores.yml` |
 | Textos da página inicial | `index.html` |
-| Curiosidades | `curiosidades/index.html` |
+| Curiosidades | `_data/curiosidades.yml` |
 
-Fontes: Big Shoulders Stencil e Barlow, licença SIL Open Font License.
+Fontes: Caveat, Barlow e Barlow Condensed, licença SIL Open Font License.

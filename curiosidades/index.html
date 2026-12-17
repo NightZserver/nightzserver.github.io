@@ -1,26 +1,22 @@
 ---
-layout: pagina
+layout: base
+aba: curiosidades
 title: Curiosidades
-resumo: O que existe por trás dos mapas que você atravessa correndo.
+resumo: Lendas, lugares bonitos e segredos de Chernarus, Namalsk e Esseker.
 ---
-<section class="fatos" style="--cor:#2a352c;--img:url('../img/chernarus.jpg')"><div class="faixa"><h2>Chernarus</h2><div>
-<h3>O mapa existe de verdade</h3><p>O relevo foi recriado com dados geográficos da área entre Ústí nad Labem e Děčín, na República Tcheca. O estúdio que faz o DayZ, a Bohemia Interactive, também é tcheco.</p>
-<h3>O mar era um rio</h3><p>No lugar do litoral de Chernarus passa um rio. Para o jogo, os criadores transformaram em oceano tudo o que ficava depois dele.</p>
-<h3>225 km² de caminhada</h3><p>Quase 100 km² são floresta, com 350 km de estradas e 50 cidades e vilas, segundo a própria Bohemia sobre a versão original do Arma 2.</p>
-</div></div></section>
-<section class="fatos" style="--cor:#2c383d;--img:url('../img/namalsk.jpg')"><div class="faixa"><h2>Namalsk</h2><div>
-<h3>A ilha é mais velha que o DayZ</h3><p>Adam "Sumrak" Franců criou Namalsk como projeto pessoal ainda na época do primeiro Arma. A versão para o DayZ atual chegou à Oficina Steam em novembro de 2020.</p>
-<h3>De modder a chefe do jogo</h3><p>O autor do mapa acabou contratado pela Bohemia e virou líder criativo do próprio DayZ.</p>
-<h3>A história está em papéis espalhados</h3><p>A trama da ilha começou numa campanha de Arma 2 e continua em documentos escondidos pelo mapa. Vale ler antes de usar para acender fogueira.</p>
-</div></div></section>
-<section class="fatos" style="--cor:#3a3224;--img:url('../img/esseker.jpg')"><div class="faixa"><h2>Esseker</h2><div>
-<h3>Veio da Bósnia</h3><p>O terreno se baseia numa região real a leste da cidade de Sanski Most, na Bósnia e Herzegovina.</p>
-<h3>Primeiro foi mapa de Arma 3</h3><p>RonhillUltra mostrou o projeto no fórum da Bohemia em janeiro de 2015. A versão para DayZ só apareceu anos depois, em 2021.</p>
-<h3>O "mapa do The Last of Us"</h3><p>Foi o apelido que a imprensa especializada deu quando ele saiu para DayZ, por causa das ruas tomadas pelo mato e dos prédios caindo.</p>
-</div></div></section>
-<section class="fatos" style="--cor:#16323a;--img:url('../img/capa.jpg')"><div class="faixa"><h2>NightZ</h2><div>
-<h3>O zoológico tem dono</h3><p>O mercado negro de Esseker funciona dentro do zoológico, bem no centro do mapa. É o pior lugar para ir às compras, e foi escolhido por isso.</p>
-<h3>Placas que flutuavam</h3><p>Esseker tinha placas paradas no ar. A gente foi atrás do erro e montou uma correção só para isso, sem mexer no resto do mapa.</p>
-<h3>Um mesmo servidor, três vezes</h3><p>Mods e configurações são iguais nos três mapas. Quando um ajuste funciona em Esseker, ele é repetido em Chernarus e Namalsk.</p>
-</div></div></section>
-<p class="fontes faixa">Fontes: <a href="https://community.bistudio.com/wiki/Chernarus">Bohemia Interactive Community</a>, <a href="https://itemlevel.net/the-popular-map-chernarus-from-dayz-really-exists/">Item Level</a>, <a href="https://steamcommunity.com/workshop/filedetails/?id=2289456201">Namalsk Island na Oficina Steam</a>, <a href="https://xgamingserver.com/blog/dayz-namalsk-map-guide/">XGamingServer</a>, <a href="https://forums.bohemia.net/forums/topic/175841-wip-esseker-post-apocalyptic-map/">fórum da Bohemia</a> e <a href="https://guided.news/spiele/dayz-bekommt-esseker-map-the-last-of-us/">Guided</a>.</p>
+{% for c in site.data.curiosidades %}{% assign s = site.data.servidores | where: "id", c.id | first %}
+<div class="folhas" id="{{ c.id }}">
+<section class="folha">
+{% if forloop.first %}<h1 class="mao enorme">Curiosidades</h1><p class="botoes pular-para"><a class="tag" href="#chernarus">Chernarus</a><a class="tag" href="#namalsk">Namalsk</a><a class="tag" href="#esseker">Esseker</a><a class="tag" href="#nightz">NightZ</a></p>{% endif %}
+<h2 class="mao enorme">{{ s.nome }}</h2>
+<figure class="foto fita"><img src="../assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }}" loading="lazy"></figure>
+<dl class="fatos">{% for h in c.historia %}<div><dt>{{ h.t }}</dt><dd>{{ h.x }}</dd></div>{% endfor %}</dl>
+</section>
+<section class="folha">
+{% for g in c.lugares %}<h3 class="mao grupo-mao">{{ g.g }}</h3><dl class="fatos">{% for l in g.i %}<div><dt>{{ l.t }}</dt><dd>{{ l.x }}</dd></div>{% endfor %}</dl>{% endfor %}
+</section></div>
+{% endfor %}
+<div class="folhas" id="nightz">
+<section class="folha"><h2 class="mao enorme">NightZ</h2><dl class="fatos"><div><dt>O zoológico tem dono</dt><dd>O mercado negro de Esseker funciona dentro do zoológico. É um péssimo lugar para ir às compras, e foi escolhido por isso.</dd></div><div><dt>Placas que flutuavam</dt><dd>Esseker tinha placas paradas no ar. A gente foi atrás do erro e montou uma correção só para isso.</dd></div><div><dt>Um mesmo servidor, três vezes</dt><dd>Mods e configurações são iguais nos três mapas. O que é corrigido em um vale para todos.</dd></div></dl></section>
+<section class="folha"><h3 class="mao grupo-mao">Conhece outra?</h3><p>Se você sabe um segredo, uma lenda ou um cantinho bonito de algum mapa, conta para a gente. As melhores entram nesta página.</p><p class="botoes"><a class="tag" href="{{ site.discord_url }}">Contar no Discord</a></p>
+<p class="fontes">Fontes: <a href="https://community.bistudio.com/wiki/Chernarus">Bohemia Interactive Community</a>, <a href="https://itemlevel.net/the-popular-map-chernarus-from-dayz-really-exists/">Item Level</a>, <a href="https://www.bisecthosting.com/blog/dayz-chernarus-map-poi-locations-loot">BisectHosting</a>, <a href="https://www.4netplayers.com/en/blog/dayz/dayz-loot-guide-best-locations">4Netplayers</a>, <a href="https://steamcommunity.com/workshop/filedetails/?id=2289456201">Namalsk Island</a>, <a href="https://www.mobygames.com/person/538757/">MobyGames</a>, <a href="https://xgamingserver.com/blog/dayz-namalsk-map-guide/">XGamingServer</a>, <a href="https://server.nitrado.net/en-US/guides/best-maps-for-dayz-servers-installation-guide">Nitrado</a>, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2462896799">Esseker</a>, <a href="https://forums.bohemia.net/forums/topic/175841-wip-esseker-post-apocalyptic-map/">fórum da Bohemia</a> e <a href="https://guided.news/spiele/dayz-bekommt-esseker-map-the-last-of-us/">Guided</a>.</p></section></div>

@@ -1,54 +1,19 @@
-# Preencha ip e vagas quando quiser mostrar no site.
-# Campo vazio ("") não aparece como erro: o site avisa que o IP sai no Discord.
-
+# Preencha ip e vagas. Campo vazio ("") mostra que o IP sai no Discord.
 - id: chernarus
   nome: Chernarus
-  imagem: chernarus.jpg
-  foco: 50% 62%
-  foco_painel: 60% 50%
-  resumo: O clássico, com floresta, vilas e o arsenal trocado.
+  imagem: chernarus-vila.jpg
+  legenda: ""
   ip: ""
   vagas: ""
-  texto: >-
-    O mapa que todo mundo acha que conhece. Aqui o arsenal vanilla saiu de cena:
-    as armas que aparecem são as variantes do mod Asmond, distribuídas seguindo a
-    lógica do loot original.
-  pontos:
-    - Só variantes Asmond, sem armas vanilla
-    - Roupas e armas variadas, sem o mesmo item repetido em toda casa
-    - Sobreviventes controlados por IA circulando pelo mapa
-
 - id: namalsk
   nome: Namalsk
-  imagem: namalsk.jpg
-  foco: 50% 62%
-  foco_painel: 76% 50%
-  resumo: A ilha mais dura do DayZ, em plena primavera.
+  imagem: namalsk-gelo.jpg
+  legenda: na primavera
   ip: ""
   vagas: ""
-  texto: >-
-    A ilha ficou famosa pelo gelo. No NightZ ela roda com o Spring Namalsk: a neve
-    recua, o verde aparece e o perigo muda de cor. As regras de loot são as mesmas
-    de Chernarus.
-  pontos:
-    - Cenário de primavera com o mod Spring Namalsk
-    - Mesmo arsenal e mesmas regras dos outros mapas
-    - IA que escuta, flanqueia e saqueia
-
 - id: esseker
   nome: Esseker
-  imagem: esseker.jpg
-  foco: 50% 55%
-  foco_painel: 88% 50%
-  resumo: Cidade em ruínas, um carro e uma moto por cidade.
+  imagem: esseker-rua.jpg
+  legenda: ""
   ip: ""
   vagas: ""
-  texto: >-
-    Prédios tomados, ruas travadas e um zoológico que ninguém visita a passeio. O loot
-    é mais generoso que o vanilla, com mais comida e armas nas delegacias, mas sem virar
-    parque de diversões.
-  pontos:
-    - Um carro e uma moto por cidade
-    - Motos sem desgaste, para não sumirem da base
-    - Itens de construção espalhados por todas as cidades
-    - Mercado negro no zoológico

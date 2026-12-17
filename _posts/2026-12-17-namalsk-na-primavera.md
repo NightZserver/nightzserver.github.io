@@ -1,8 +1,8 @@
 ---
 title: Namalsk na primavera
 resumo: Por que escolhemos a versão de primavera da ilha mais fria do DayZ.
-imagem: namalsk-usina.jpg
-foco: 50% 45%
+imagem: namalsk-gelo.jpg
+alt: Sobrevivente sentado na neve olha a ilha de Namalsk
 mapa: Namalsk
 date: 2026-12-17 12:00:00 -0300
 ---

@@ -1,0 +1,1 @@
+<ul class="posts">{% for p in site.posts %}<li><a href="{{ include.r }}{{ p.url | remove_first: '/' }}"{% if p.url == page.url %} aria-current="page"{% endif %}>{{ p.title }}</a></li>{% endfor %}</ul>

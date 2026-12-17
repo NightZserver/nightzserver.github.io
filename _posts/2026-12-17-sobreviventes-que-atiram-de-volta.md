@@ -2,7 +2,7 @@
 title: Os sobreviventes que atiram de volta
 resumo: A IA do NightZ escuta, dá a volta e carrega pouca coisa. Veja como lidar com ela.
 imagem: bots.jpg
-foco: 50% 55%
+alt: Três sobreviventes armados saem da floresta
 date: 2026-12-17 11:00:00 -0300
 ---
 Num servidor PVE só com infectados, depois de alguns dias você para de ter medo. Infectado corre em linha reta. Por isso colocamos gente no mapa: sobreviventes controlados por IA, usando o DayZ Expansion AI.

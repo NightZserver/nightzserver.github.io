@@ -1,0 +1,19 @@
+---
+layout: base
+aba: mapas
+---
+{%- capture r -%}{% include raiz.html %}{%- endcapture -%}{%- assign s = site.data.servidores | where: "id", page.mapa | first -%}{%- assign c = site.data.curiosidades | where: "id", page.mapa | first -%}
+<div class="folhas">
+<section class="folha">
+<h1 class="mao enorme">{{ s.nome }}</h1>{% if s.legenda != "" %}<p class="mao legenda">{{ s.legenda }}</p>{% endif %}
+<figure class="foto fita"><img src="{{ r }}assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }} no DayZ"></figure>
+<dl class="ficha"><div><dt>Modo</dt><dd>PVE</dd></div><div><dt>Vagas</dt><dd>{% if s.vagas != "" %}{{ s.vagas }}{% else %}A confirmar{% endif %}</dd></div><div class="larga"><dt>IP</dt><dd>{% if s.ip != "" %}<code>{{ s.ip }}</code>{% else %}Sai primeiro no Discord{% endif %}</dd></div></dl>
+<p class="botoes"><a class="tag" href="{{ r }}como-entrar/">Como entrar</a><a class="tag" href="{{ site.discord_url }}">Entrar no Discord</a></p>
+</section>
+<section class="folha">
+<h2 class="mao grande">Lugares para conhecer</h2>
+{% for g in c.lugares %}<h3 class="grupo">{{ g.g }}</h3><ul class="nomes">{% for l in g.i %}<li>{{ l.t }}</li>{% endfor %}</ul>{% endfor %}
+<p class="botoes"><a class="tag" href="{{ r }}curiosidades/#{{ s.id }}">Ver a história de cada um</a></p>
+<h3 class="mao outros">Outros mapas</h3>
+<div class="minis">{% for o in site.data.servidores %}{% unless o.id == s.id %}<a class="clk" href="{{ r }}mapas/{{ o.id }}/"><span class="foto"><img src="{{ r }}assets/img/{{ o.imagem }}" alt=""></span><span class="tag">Ver {{ o.nome }}</span></a>{% endunless %}{% endfor %}</div>
+</section></div>

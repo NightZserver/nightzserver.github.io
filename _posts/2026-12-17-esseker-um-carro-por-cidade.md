@@ -1,8 +1,8 @@
 ---
 title: Esseker tem um carro e uma moto por cidade
 resumo: Motos que não somem, peças de construção em toda cidade e um zoológico que virou mercado negro.
-imagem: esseker.jpg
-foco: 50% 45%
+imagem: esseker-rua.jpg
+alt: Rua de Esseker tomada pelo mato
 mapa: Esseker
 date: 2026-12-17 13:00:00 -0300
 ---
@@ -22,4 +22,4 @@ Os itens de construção estão espalhados pelo mapa todo, com pelo menos dois d
 
 ## Compras, com e sem risco
 
-Os traders ficam juntos, em lugar fechado, com a safe zone circulada no mapa. Já o mercado negro fica dentro do zoológico, bem no centro. Vá de dia, vá acompanhado e não confie no silêncio das jaulas.
+Os traders ficam juntos, em lugar fechado, com a safe zone circulada no mapa. Já o mercado negro fica dentro do zoológico. Vá de dia, vá acompanhado e não confie no silêncio das jaulas.

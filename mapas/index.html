@@ -1,17 +1,1 @@
----
-layout: pagina
-title: Mapas
-resumo: Três cenários, uma configuração só. O que muda é como cada lugar tenta acabar com você.
----
-{% for s in site.data.servidores %}
-<section class="mapa" id="{{ s.id }}">
-  <img src="../assets/img/{{ s.imagem }}" alt="Ilustração de {{ s.nome }}"{% if s.foco %} style="object-position:{{ s.foco }}"{% endif %}{% unless forloop.first %} loading="lazy"{% endunless %}>
-  <div class="faixa">
-    <div><h2>{{ s.nome }}</h2><p>{{ s.texto }}</p></div>
-    <div>
-      <ul>{% for x in s.pontos %}<li>{{ x }}</li>{% endfor %}</ul>
-      <p class="ip">{% if s.ip != "" %}IP <code>{{ s.ip }}</code>{% else %}O IP deste mapa sai primeiro no Discord.{% endif %}{% if s.vagas != "" %} Vagas: {{ s.vagas }}.{% endif %}</p>
-    </div>
-  </div>
-</section>
-{% endfor %}
+<!DOCTYPE html><html lang="pt-BR"><meta charset="utf-8"><title>NightZ</title><meta http-equiv="refresh" content="0;url=../"><a href="../">Ir para os mapas</a></html>

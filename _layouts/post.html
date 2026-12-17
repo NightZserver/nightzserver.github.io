@@ -2,13 +2,10 @@
 layout: base
 ---
 {%- capture r -%}{% include raiz.html %}{%- endcapture -%}
-<article class="post">
-  <header style="background-image:linear-gradient(#0c1d2200 25%,#0c1d22a6 62%,#0c1d22 98%),url('{{ r }}assets/img/{{ page.imagem | default: 'hero-noite.jpg' }}'){% if page.foco %};background-position:{{ page.foco }}{% endif %}">
-    <div class="coluna"><h1>{{ page.title }}</h1><p>{% include data.html d=page.date %}{%- if page.mapa %}, sobre {{ page.mapa }}{% endif %}</p></div>
-  </header>
-  <div class="coluna texto">{{ content }}</div>
-  <footer class="coluna">
-    {% if page.previous %}<a href="{{ r }}{{ page.previous.url | remove_first: '/' }}"><span>Post anterior</span>{{ page.previous.title }}</a>{% endif %}
-    {% if page.next %}<a href="{{ r }}{{ page.next.url | remove_first: '/' }}"><span>Próximo post</span>{{ page.next.title }}</a>{% endif %}
-  </footer>
-</article>
+<div class="folhas artigo">
+<aside class="folha"><div class="fixo">{% include logo.html r=r p=1 %}<h2 class="mao grande">Diário do servidor</h2>{% include lista-posts.html r=r %}<p class="rabisco">Achou algo estranho no servidor? <a href="{{ site.discord_url }}">Conta no Discord.</a></p></div></aside>
+<article class="folha texto">
+{% if page.imagem %}<figure class="foto fita"><img src="{{ r }}assets/img/{{ page.imagem }}" alt="{{ page.alt }}"></figure>{% endif %}
+<h1 class="mao">{{ page.title }}</h1><p class="data">{% include data.html d=page.date %}</p>
+{{ content }}
+</article></div>

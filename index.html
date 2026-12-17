@@ -1,84 +1,15 @@
 ---
 layout: base
-classe: inicio
+aba: mapas
 ---
-<section class="hero" id="hero">
-  <img class="noite" src="assets/img/hero-noite.jpg" alt="Ilustração: um sobrevivente agachado no mato observa dois infectados no quintal de uma casa, à noite" fetchpriority="high">
-  <img class="luz" src="assets/img/hero-luz.jpg" alt="" aria-hidden="true">
-  <div class="faixa">
-    <h1><img src="assets/img/logo.webp" alt="NightZ" width="1200" height="401" fetchpriority="high"></h1>
-    <p class="lema">Sobreviva ou morra.</p>
-    <p class="intro">Servidores DayZ PVE em três mapas, com o mesmo arsenal, as mesmas regras e sobreviventes de IA que atiram de volta.</p>
-    <p class="acoes">{% include discord.html %}<a class="botao vazado" href="mapas/">Ver os mapas</a></p>
-  </div>
-  <p class="dica">Mova a lanterna pela cena</p>
+<div class="folhas">
+<section class="folha">
+<h1 class="so-logo">{% include logo.html r="./" %}</h1>
+<p class="mao intro">Servidores DayZ PVE em três mapas, com o mesmo arsenal, as mesmas regras e sobreviventes de IA que atiram de volta.</p>
+<div class="mapa-papel"><img src="assets/img/mapa.jpg" alt="Mapa de papel com a safe zone circulada e o mercado negro marcado com um X" width="1300" height="910"><svg viewBox="0 0 520 360" aria-hidden="true"><g fill="none" stroke="#a32d1c" stroke-width="4.5" stroke-linecap="round"><path d="M196 124c36-20 64 2 58 30s-50 38-72 18-12-36 18-48"/><path d="M366 162l28 28M394 162l-28 28"/><path d="M256 164c36 26 70 30 102 14" stroke-dasharray="11 9"/></g><g fill="#a32d1c" font-family="Caveat" font-weight="700" font-size="33"><text x="264" y="134" transform="rotate(-3 264 134)">safe zone</text><text x="262" y="232" transform="rotate(-2 262 232)">mercado negro!</text></g></svg></div>
+<p class="rabisco lema">Sobreviva ou morra.</p>
 </section>
-
-<section class="sobre faixa">
-  <h2>O perigo não é o outro jogador</h2>
-  <div>
-    <p>No NightZ, quem joga está do mesmo lado. A ameaça vem dos infectados, da fome e de grupos de sobreviventes controlados por inteligência artificial: eles ouvem seus passos, dão a volta e levam o que encontram pelo caminho.</p>
-    <p>São três mapas com a mesma configuração. O que a gente corrige em um vale para todos, então você troca de cenário sem ter que reaprender o servidor.</p>
-  </div>
-</section>
-
-<section class="paineis" aria-label="Mapas">
-  {% for s in site.data.servidores %}
-  <a href="mapas/#{{ s.id }}" style="background-image:url('assets/img/{{ s.imagem }}'){% if s.foco_painel %};background-position:{{ s.foco_painel }}{% endif %}">
-    <h3>{{ s.nome }}</h3><p>{{ s.resumo }}</p>
-  </a>
-  {% endfor %}
-</section>
-
-<section class="casa"><div class="faixa">
-  <h2>O que muda no NightZ</h2>
-  <dl>
-    <div><dt>Arsenal Asmond</dt><dd>As armas vanilla saíram. No lugar, só as variantes do mod, com quantidade controlada para achado continuar sendo achado.</dd></div>
-    <div><dt>IA com ouvido</dt><dd>Os bots carregam só o básico para sobreviver, reagem a barulho e tentam te cercar pelo flanco.</dd></div>
-    <div><dt>Trader em lugar fechado</dt><dd>Todos os comerciantes ficam juntos dentro de uma construção do próprio mapa, com a safe zone circulada no mapa e caixa eletrônico.</dd></div>
-    <div><dt>Mercado negro</dt><dd>Fica longe da safe zone, em área perigosa. Em Esseker, é dentro do zoológico.</dd></div>
-    <div><dt>Mochilas com o dobro</dt><dd>Toda mochila tem duas vezes o espaço normal. Você escolhe melhor o que leva e volta menos vezes.</dd></div>
-    <div><dt>Carro sem senha</dt><dd>Nenhum veículo do servidor tem tranca ou código. Achou, consertou, dirigiu.</dd></div>
-  </dl>
-</div></section>
-
-<section class="ultimos faixa">
-  <div class="linha"><h2>Do blog</h2><a href="blog/">Ver todos os posts</a></div>
-  {% assign p = site.posts.first %}
-  <div class="grade">
-    <a class="destaque" href="{{ p.url | remove_first: '/' }}"><img src="assets/img/{{ p.imagem }}" alt="" loading="lazy"><h3>{{ p.title }}</h3><p>{{ p.resumo }}</p></a>
-    <ul>{% for p in site.posts offset:1 limit:4 %}<li><a href="{{ p.url | remove_first: '/' }}"><h3>{{ p.title }}</h3><p>{{ p.resumo }}</p></a></li>{% endfor %}</ul>
-  </div>
-</section>
-
-<section class="sabia"><div class="faixa">
-  <div><h2>O mar de Chernarus, na vida real, é um rio</h2>
-  <p>O terreno foi copiado de uma região da República Tcheca. Tem mais histórias assim sobre os três mapas.</p>
-  <p><a class="botao escuro" href="curiosidades/">Ler as curiosidades</a></p></div>
-</div></section>
-
-<section class="entrar faixa" id="como-entrar">
-  <h2>Como entrar</h2>
-  <ol>
-    <li><h3>Tenha o DayZ no PC</h3><p>Os servidores usam mods da Oficina Steam, então é preciso a versão de PC.</p></li>
-    <li><h3>Procure por NightZ no launcher</h3><p>Use o launcher do próprio DayZ ou o DZSA Launcher. Ele lista os mods do servidor e baixa o que faltar.</p></li>
-    <li><h3>Escolha o mapa e conecte</h3><p>O primeiro download demora, porque os mapas são grandes. Depois disso, é só entrar.</p></li>
-  </ol>
-</section>
-
-<section class="perguntas faixa" id="perguntas">
-  <h2>Perguntas frequentes</h2>
-  <div>
-    <details><summary>Dá para matar outros jogadores?</summary><p>O NightZ é PVE: a proposta é jogar contra o mapa, os infectados e a IA, não contra quem está online com você.</p></details>
-    <details><summary>Preciso baixar os mods um por um?</summary><p>Não. O launcher lê a lista do servidor e baixa todos de uma vez, incluindo a tela de carregamento do NightZ.</p></details>
-    <details><summary>Meu personagem viaja de um mapa para outro?</summary><p>Por enquanto, não. Cada mapa tem o seu personagem, o seu loot e as suas bases.</p></details>
-    <details><summary>Minha moto vai sumir da base?</summary><p>Em Esseker o desgaste das motos foi desligado justamente para isso não acontecer.</p></details>
-    <details><summary>Funciona em console?</summary><p>Não. Os servidores dependem de mods que só existem no PC.</p></details>
-  </div>
-</section>
-
-<section class="chamada"><div class="faixa">
-  <h2>A noite é melhor em grupo</h2>
-  <p>Avisos de atualização, ajuda com mods, gente para jogar e uma sala só para curiosidades.</p>
-  {% include discord.html classe="claro" %}
-</div></section>
+<section class="folha">
+<h2 class="mao grande">Escolha o mapa</h2>
+<ul class="mapas">{% for s in site.data.servidores %}<li><a class="clk" href="mapas/{{ s.id }}/"><span class="foto"><img src="assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }}"></span><span class="nome"><strong class="mao">{{ s.nome }}</strong>{% if s.legenda != "" %}<span class="mao">{{ s.legenda }}</span>{% endif %}<span class="tag">Ver {{ s.nome }}</span></span></a></li>{% endfor %}</ul>
+</section></div>

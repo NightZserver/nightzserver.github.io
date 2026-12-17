@@ -1,0 +1,90 @@
+# Curiosidades e lugares de cada mapa. Copie um bloco para acrescentar outro.
+- id: chernarus
+  historia:
+    - t: O mapa existe de verdade
+      x: O relevo foi recriado com dados da região entre Ústí nad Labem e Děčín, na República Tcheca.
+    - t: O mar era um rio
+      x: Na vida real, um rio passa onde fica o litoral. Os criadores transformaram em oceano tudo o que vinha depois dele.
+    - t: 225 km² para se perder
+      x: Quase 100 km² são floresta, com 350 km de estradas e 50 cidades e vilas, segundo a Bohemia.
+  lugares:
+    - g: Principais
+      i:
+        - t: Chernogorsk
+          x: Nasceu como vila de pescadores e virou a maior cidade e o maior porto da província.
+        - t: Base aérea de Vybor
+          x: A famosa NWAF, maior base militar do mapa. A torre de controle vê tudo, e todo mundo vê a torre.
+    - g: Mais bonitos
+      i:
+        - t: Represa de Pobeda
+          x: Fica no extremo norte. O acampamento Metallurgist tem vista para ela.
+        - t: Ilha Skalisty
+          x: Na história do jogo, virou reserva natural no começo dos anos 90.
+        - t: Svyato-Romanovsky
+          x: A única estação de esqui do mapa, cheia de cabanas.
+    - g: Mais curiosos
+      i:
+        - t: Castelo do Diabo
+          x: Era o castelo de Kozlovo, até o bandido Jakub Čert morar lá. "Čert" quer dizer diabo. Diz a lenda que ele morreu queimado na torre e que o espírito de Ivan Kozlov ainda assombra as ruínas.
+        - t: Stary Sobor
+          x: Uma das povoações mais antigas. Os moradores fazem piada da rivalidade com a vizinha Novy Sobor.
+- id: namalsk
+  historia:
+    - t: A ilha é mais velha que o DayZ
+      x: Adam "Sumrak" Franců criou Namalsk como projeto pessoal ainda na época do primeiro Arma.
+    - t: De modder a chefe do jogo
+      x: O autor foi trabalhar na Bohemia e aparece nos créditos do DayZ como líder de projeto.
+    - t: Inspirou um mapa oficial
+      x: Dizem que Sakhal, o mapa de neve oficial do DayZ, nasceu inspirado em Namalsk.
+  lugares:
+    - g: Principais
+      i:
+        - t: Vorkuta
+          x: Uma cidade grande e abandonada, que lembra o clima de Pripyat, a cidade de Chernobyl.
+        - t: Instituto de pesquisa
+          x: Um dos pontos soviéticos da ilha, junto com a mina de urânio e as bases militares.
+    - g: Mais bonitos
+      i:
+        - t: Represa de Sebjan
+          x: Uma das poucas passagens por terra entre o norte e o sul. Bonita de longe, tensa de perto.
+        - t: Tara
+          x: O porto industrial da ilha. Também é onde aparecem peças do traje espacial.
+    - g: Mais curiosos
+      i:
+        - t: Submarino nuclear
+          x: Há um submarino abandonado e escondido no mar gelado do norte. Já achou?
+        - t: Athena-2
+          x: Um laboratório com seis andares para baixo, no escuro total. Leve pilha sobrando.
+        - t: Tempestade EVR
+          x: Antes de ela chegar, dá para ouvir vozes de crianças ao longe. Ouviu? Corra para dentro e feche as portas.
+- id: esseker
+  historia:
+    - t: Veio da Bósnia
+      x: O mapa se baseia numa região real a leste de Sanski Most, com ajuda de fotos e imagens de satélite.
+    - t: Primeiro foi de Arma 3
+      x: RonhillUltra mostrou o projeto em 2015. A versão para DayZ chegou em 2021.
+    - t: O "mapa do The Last of Us"
+      x: Foi o apelido que ganhou da imprensa, por causa das ruas tomadas pelo mato.
+  lugares:
+    - g: Principais
+      i:
+        - t: Cidade de Esseker
+          x: O coração do mapa, com fios esticados entre os prédios e uma grande passarela.
+        - t: Aeródromo de Adela e base Bondstil
+          x: Os pontos militares mais conhecidos. O aeródromo fica logo ao sul da cidade.
+    - g: Mais bonitos
+      i:
+        - t: Montanhas Kozara
+          x: Têm o nome de uma serra que existe de verdade na Bósnia.
+        - t: Resort Chardak
+          x: Para dar um tempo do concreto da capital.
+    - g: Mais curiosos
+      i:
+        - t: O zoológico
+          x: Tem objetos feitos só para ele. No NightZ, é onde funciona o mercado negro.
+        - t: Bairros alagados
+          x: Parte da cidade está debaixo d'água, e você anda por passarelas de madeira improvisadas.
+        - t: Fila de carros
+          x: Há engarrafamentos de sucata com centenas de metros. Ninguém chegou ao destino.
+        - t: Base subterrânea
+          x: Jogadores contam que há uma na parte oeste da cidade.

@@ -1,10 +1,10 @@
 ---
-layout: pagina
-title: Blog
-resumo: O que mudou nos servidores, por que mudou e o que a gente aprendeu quebrando coisa.
+layout: base
+aba: diario
+title: Diário
+resumo: O que mudou nos servidores NightZ e por quê.
 ---
-<ul class="lista faixa">
-{% for p in site.posts %}
-<li><a href="../{{ p.url | remove_first: '/' }}"><img src="../assets/img/{{ p.imagem }}" alt="" loading="lazy"><div><h2>{{ p.title }}</h2><p>{{ p.resumo }}</p><p class="miudo">{% include data.html d=p.date %}</p></div></a></li>
-{% endfor %}
-</ul>
+{% assign p = site.posts.first %}
+<div class="folhas">
+<section class="folha">{% include logo.html r="../" p=1 %}<h1 class="mao grande">Diário do servidor</h1>{% include lista-posts.html r="../" %}<p class="rabisco">Achou algo estranho no servidor? <a href="{{ site.discord_url }}">Conta no Discord.</a></p></section>
+<article class="folha texto"><figure class="foto fita"><img src="../assets/img/{{ p.imagem }}" alt="{{ p.alt }}"></figure><h2 class="mao titulo">{{ p.title }}</h2><p class="data">{% include data.html d=p.date %}</p>{{ p.excerpt }}<p class="botoes"><a class="tag" href="../{{ p.url | remove_first: '/' }}">Continuar lendo</a></p></article></div>
