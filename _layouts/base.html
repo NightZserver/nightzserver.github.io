@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="NightZ">
 <meta property="og:title" content="{{ page.title | default: 'NightZ: servidores DayZ PVE' | escape }}">
 <meta property="og:description" content="{{ page.resumo | default: site.description | escape }}">
-<meta property="og:image" content="{% assign capa = page.imagem | default: 'capa.jpg' %}{{ '/assets/img/' | append: capa | absolute_url }}">
+<meta property="og:image" content="{% assign capa = page.imagem | default: 'compartilhar.jpg' %}{{ '/assets/img/' | append: capa | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{{ r }}assets/img/icone.png" type="image/png">
 <link rel="preload" href="{{ r }}assets/fonts/stencil-800.woff2" as="font" type="font/woff2" crossorigin>
@@ -19,7 +19,7 @@
 <body class="{{ page.classe }}">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
-  <a class="marca" href="{{ r }}" aria-label="NightZ, página inicial">NIGHTZ</a>
+  <a class="marca" href="{{ r }}" aria-label="NightZ, página inicial"><img src="{{ r }}assets/img/logo-pequeno.webp" alt="NightZ" width="300" height="100"></a>
   <nav aria-label="Principal">
     <a href="{{ r }}mapas/"{% if page.url contains '/mapas/' %} aria-current="page"{% endif %}>Mapas</a>
     <a href="{{ r }}blog/"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
@@ -33,7 +33,7 @@
 </main>
 <footer class="rodape">
   <div class="faixa">
-    <p class="marca">NIGHTZ</p>
+    <img class="marca" src="{{ r }}assets/img/logo-pequeno.webp" alt="NightZ" width="300" height="100">
     <nav aria-label="Rodapé">
       <a href="{{ r }}mapas/">Mapas</a><a href="{{ r }}blog/">Blog</a><a href="{{ r }}curiosidades/">Curiosidades</a><a href="{{ r }}#perguntas">Perguntas</a>
       {% if site.discord_url and site.discord_url != "" %}<a href="{{ site.discord_url }}">Discord</a>{% endif %}

@@ -2,9 +2,9 @@
 title: NightZ
 description: Servidores DayZ PVE em Chernarus, Namalsk e Esseker. Mapas, novidades e curiosidades da comunidade NightZ.
 
-# Cole aqui o link de convite do Discord. Enquanto estiver vazio,
-# o site mostra "Discord em breve" no lugar do botão.
-discord_url: ""
+# Link de convite do Discord. Se ficar vazio, o site mostra
+# "Discord em breve" no lugar do botão.
+discord_url: "https://discord.gg/B6PBDWNfTr"
 
 # IPs e vagas ficam em _data/servidores.yml
 # =====================================================================
