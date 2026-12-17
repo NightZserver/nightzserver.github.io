@@ -12,9 +12,9 @@
 <meta property="og:description" content="{{ page.resumo | default: site.description | escape }}">
 <meta property="og:image" content="{% assign capa = page.imagem | default: 'compartilhar.jpg' %}{{ '/assets/img/' | append: capa | absolute_url }}">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{{ r }}assets/img/icone.png" type="image/png">
+<link rel="icon" href="{{ r }}assets/img/icone.png?v={{ site.time | date: '%s' }}" type="image/png">
 <link rel="preload" href="{{ r }}assets/fonts/stencil-800.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{{ r }}assets/css/nightz.css">
+<link rel="stylesheet" href="{{ r }}assets/css/nightz.css?v={{ site.time | date: '%s' }}">
 </head>
 <body class="{{ page.classe }}">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
@@ -41,6 +41,6 @@
     <p class="miudo">NightZ é uma comunidade de fãs, sem vínculo com a Bohemia Interactive. DayZ é marca da Bohemia Interactive. Namalsk é obra de Sumrak e Esseker é obra de RonhillUltra e equipe; os mods citados pertencem aos seus autores. As imagens deste site são ilustrações, não capturas do jogo.</p>
   </div>
 </footer>
-<script src="{{ r }}assets/js/nightz.js" defer></script>
+<script src="{{ r }}assets/js/nightz.js?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>
