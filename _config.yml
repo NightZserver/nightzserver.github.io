@@ -17,3 +17,6 @@ exclude: [README.md]
 defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
+
+# Aviso no site. Quando os servidores abrirem, deixe assim: aviso: ""
+aviso: "Servidores em preparação. A abertura será anunciada no Discord."

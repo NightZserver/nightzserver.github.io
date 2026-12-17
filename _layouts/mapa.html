@@ -9,7 +9,7 @@ aba: mapas
 <figure class="foto fita"><img src="{{ r }}assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }} no DayZ"></figure>
 <h2 class="mao grupo-mao">Você sabia?</h2>
 <dl class="fatos">{% for h in c.historia limit: 2 %}<div><dt>{{ h.t }}</dt><dd>{{ h.x }}</dd></div>{% endfor %}</dl>
-<p>IP, vagas e regras do servidor estão no Discord.</p>
+{% if site.aviso and site.aviso != "" %}{% include aviso.html %}{% else %}<p>IP, vagas e regras do servidor estão no Discord.</p>{% endif %}
 <p class="botoes"><a class="tag" href="{{ site.discord_url }}">Entrar no Discord</a><a class="tag" href="{{ r }}como-entrar/">Como entrar</a></p>
 </section>
 <section class="folha">

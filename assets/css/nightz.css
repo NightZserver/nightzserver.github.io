@@ -37,6 +37,7 @@ a{color:var(--vermelho)}
 .rabisco{font:700 34px/1.1 Caveat,cursive;color:var(--vermelho);transform:rotate(-1.5deg);margin-top:8px}.lema{font-size:40px}
 .tag{display:inline-flex;align-items:center;min-height:46px;padding:4px 18px;background:var(--laranja);color:#1b1307;font:600 23px/1.1 Condensada,sans-serif;text-decoration:none;box-shadow:0 2px 0 #9a5f0e,0 5px 10px #0007;transition:background .15s,translate .15s}
 a.tag:hover{background:#ffc45c;translate:0 -2px}
+.aviso{align-self:stretch;background:#fffaf0;border-left:6px solid var(--vermelho);padding:14px 18px;font-weight:600;line-height:1.35;box-shadow:0 2px 6px #0005}
 .botoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:6px}
 .cartaz{display:block;align-self:stretch;background:#141210;padding:18px 24px;transform:rotate(-1.3deg);box-shadow:0 3px 4px #0007,0 12px 22px #0007}
 .cartaz img{width:100%}.cartaz.menor{align-self:flex-start;width:260px;padding:12px 16px}

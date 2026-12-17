@@ -11,5 +11,5 @@ aba: mapas
 </section>
 <section class="folha">
 <h2 class="mao grande">Escolha o mapa</h2>
-<ul class="mapas">{% for s in site.data.servidores %}<li><a class="clk" href="mapas/{{ s.id }}/"><span class="foto"><img src="assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }}"></span><span class="nome"><strong class="mao">{{ s.nome }}</strong>{% if s.legenda != "" %}<span class="mao">{{ s.legenda }}</span>{% endif %}<span class="tag">Ver {{ s.nome }}</span></span></a></li>{% endfor %}</ul>
+{% include aviso.html %}<ul class="mapas">{% for s in site.data.servidores %}<li><a class="clk" href="mapas/{{ s.id }}/"><span class="foto"><img src="assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }}"></span><span class="nome"><strong class="mao">{{ s.nome }}</strong>{% if s.legenda != "" %}<span class="mao">{{ s.legenda }}</span>{% endif %}<span class="tag">Ver {{ s.nome }}</span></span></a></li>{% endfor %}</ul>
 </section></div>
