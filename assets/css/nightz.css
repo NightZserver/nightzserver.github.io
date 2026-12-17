@@ -58,9 +58,7 @@ a.tag:hover{background:#ffc45c;translate:0 -2px}
 .mapas li:nth-child(2) .foto{transform:rotate(1.3deg)}
 .nome{display:flex;flex-direction:column;align-items:flex-start;gap:8px}.nome strong{font-size:46px}.nome span.mao{font-size:30px;font-weight:600}
 
-.ficha{display:grid;grid-template-columns:1fr 1fr;align-self:stretch;background:#fffaf0;box-shadow:0 2px 6px #0005;margin-top:6px}
-.ficha div{padding:12px 18px;border-bottom:1px solid #cfc4a8}.ficha .larga{grid-column:1/-1;border:0}
-dt{font-weight:700}.ficha dt{font-size:16px;font-weight:600;color:#5e5745}.ficha dd{white-space:nowrap;font-size:22px;font-weight:700}code{font:inherit;user-select:all}
+dt{font-weight:700}
 .grupo{font-size:21px;margin-bottom:-12px}.nomes{list-style:none;display:flex;flex-wrap:wrap;gap:4px 22px}.nomes li{font:600 31px/1.2 Caveat,cursive}
 .outros{font-size:38px;margin-top:22px}.minis{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-self:stretch}.minis a{display:grid;gap:14px;justify-items:start}
 
@@ -94,5 +92,5 @@ details+details{margin-top:-14px}
   .folha{padding:34px 26px 42px;border-radius:4px!important}.folha+.folha{border-top:2px dashed #8a7a56}
   .artigo .folha:first-child{order:2}.artigo .folha+.folha{border-top:0}.artigo .folha:first-child{border-top:2px dashed #8a7a56}
 }
-@media(max-width:480px){body{font-size:18px}.folha{padding:28px 18px 36px}.mapas a{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}.nome strong{font-size:37px}.nome span.mao{font-size:25px}.tag{font-size:20px;padding:4px 13px}.intro{font-size:28px}.ficha dd{font-size:20px}.minis{gap:16px}.passos li{grid-template-columns:48px 1fr}}
+@media(max-width:480px){body{font-size:18px}.folha{padding:28px 18px 36px}.mapas a{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:16px}.nome strong{font-size:37px}.nome span.mao{font-size:25px}.tag{font-size:20px;padding:4px 13px}.intro{font-size:28px}.minis{gap:16px}.passos li{grid-template-columns:48px 1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}@view-transition{navigation:none}}

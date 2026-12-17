@@ -7,8 +7,10 @@ aba: mapas
 <section class="folha">
 <h1 class="mao enorme">{{ s.nome }}</h1>{% if s.legenda != "" %}<p class="mao legenda">{{ s.legenda }}</p>{% endif %}
 <figure class="foto fita"><img src="{{ r }}assets/img/{{ s.imagem }}" alt="Vista de {{ s.nome }} no DayZ"></figure>
-<dl class="ficha"><div><dt>Modo</dt><dd>PVE</dd></div><div><dt>Vagas</dt><dd>{% if s.vagas != "" %}{{ s.vagas }}{% else %}A confirmar{% endif %}</dd></div><div class="larga"><dt>IP</dt><dd>{% if s.ip != "" %}<code>{{ s.ip }}</code>{% else %}Sai primeiro no Discord{% endif %}</dd></div></dl>
-<p class="botoes"><a class="tag" href="{{ r }}como-entrar/">Como entrar</a><a class="tag" href="{{ site.discord_url }}">Entrar no Discord</a></p>
+<h2 class="mao grupo-mao">Você sabia?</h2>
+<dl class="fatos">{% for h in c.historia limit: 2 %}<div><dt>{{ h.t }}</dt><dd>{{ h.x }}</dd></div>{% endfor %}</dl>
+<p>IP, vagas e regras do servidor estão no Discord.</p>
+<p class="botoes"><a class="tag" href="{{ site.discord_url }}">Entrar no Discord</a><a class="tag" href="{{ r }}como-entrar/">Como entrar</a></p>
 </section>
 <section class="folha">
 <h2 class="mao grande">Lugares para conhecer</h2>

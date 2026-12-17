@@ -1,19 +1,13 @@
-# Preencha ip e vagas. Campo vazio ("") mostra que o IP sai no Discord.
+# Nome, foto e legenda de cada mapa. IP e vagas ficam no Discord.
 - id: chernarus
   nome: Chernarus
   imagem: chernarus-vila.jpg
   legenda: ""
-  ip: ""
-  vagas: ""
 - id: namalsk
   nome: Namalsk
   imagem: namalsk-gelo.jpg
   legenda: na primavera
-  ip: ""
-  vagas: ""
 - id: esseker
   nome: Esseker
   imagem: esseker-rua.jpg
   legenda: ""
-  ip: ""
-  vagas: ""

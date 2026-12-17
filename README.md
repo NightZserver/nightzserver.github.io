@@ -31,7 +31,7 @@ Para usar um print seu, envie para `assets/img` e escreva o nome do arquivo em `
 | O quê | Onde |
 |---|---|
 | Link do Discord | `discord_url` em `_config.yml` |
-| IP, vagas e textos dos mapas | `_data/servidores.yml` |
+| Nome, foto e legenda dos mapas | `_data/servidores.yml` |
 | Textos da página inicial | `index.html` |
 | Curiosidades | `_data/curiosidades.yml` |
 
