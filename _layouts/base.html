@@ -1,0 +1,46 @@
+{%- capture r -%}{% include raiz.html %}{%- endcapture -%}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>{% if page.title %}{{ page.title }} | NightZ{% else %}NightZ: servidores DayZ PVE{% endif %}</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.resumo | default: site.description | escape }}">
+<meta name="theme-color" content="#0c1d22">
+<meta property="og:site_name" content="NightZ">
+<meta property="og:title" content="{{ page.title | default: 'NightZ: servidores DayZ PVE' | escape }}">
+<meta property="og:description" content="{{ page.resumo | default: site.description | escape }}">
+<meta property="og:image" content="{% assign capa = page.imagem | default: 'capa.jpg' %}{{ '/assets/img/' | append: capa | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ r }}assets/img/icone.png" type="image/png">
+<link rel="preload" href="{{ r }}assets/fonts/stencil-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ r }}assets/css/nightz.css">
+</head>
+<body class="{{ page.classe }}">
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <a class="marca" href="{{ r }}" aria-label="NightZ, página inicial">NIGHTZ</a>
+  <nav aria-label="Principal">
+    <a href="{{ r }}mapas/"{% if page.url contains '/mapas/' %} aria-current="page"{% endif %}>Mapas</a>
+    <a href="{{ r }}blog/"{% if page.url contains '/blog/' %} aria-current="page"{% endif %}>Blog</a>
+    <a href="{{ r }}curiosidades/"{% if page.url contains '/curiosidades/' %} aria-current="page"{% endif %}>Curiosidades</a>
+    <a href="{{ r }}#como-entrar">Como entrar</a>
+  </nav>
+  {% include discord.html classe="pequeno" texto="Discord" %}
+</header>
+<main id="conteudo">
+{{ content }}
+</main>
+<footer class="rodape">
+  <div class="faixa">
+    <p class="marca">NIGHTZ</p>
+    <nav aria-label="Rodapé">
+      <a href="{{ r }}mapas/">Mapas</a><a href="{{ r }}blog/">Blog</a><a href="{{ r }}curiosidades/">Curiosidades</a><a href="{{ r }}#perguntas">Perguntas</a>
+      {% if site.discord_url and site.discord_url != "" %}<a href="{{ site.discord_url }}">Discord</a>{% endif %}
+    </nav>
+    <p class="miudo">NightZ é uma comunidade de fãs, sem vínculo com a Bohemia Interactive. DayZ é marca da Bohemia Interactive. Namalsk é obra de Sumrak e Esseker é obra de RonhillUltra e equipe; os mods citados pertencem aos seus autores. As imagens deste site são ilustrações, não capturas do jogo.</p>
+  </div>
+</footer>
+<script src="{{ r }}assets/js/nightz.js" defer></script>
+</body>
+</html>

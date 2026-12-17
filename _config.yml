@@ -1,0 +1,19 @@
+# ================= NightZ: o que você mais vai mexer =================
+title: NightZ
+description: Servidores DayZ PVE em Chernarus, Namalsk e Esseker. Mapas, novidades e curiosidades da comunidade NightZ.
+
+# Cole aqui o link de convite do Discord. Enquanto estiver vazio,
+# o site mostra "Discord em breve" no lugar do botão.
+discord_url: ""
+
+# IPs e vagas ficam em _data/servidores.yml
+# =====================================================================
+
+lang: pt-BR
+timezone: America/Sao_Paulo
+markdown: kramdown
+permalink: /blog/:title/
+exclude: [README.md]
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }

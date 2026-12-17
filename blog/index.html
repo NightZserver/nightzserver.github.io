@@ -1,0 +1,10 @@
+---
+layout: pagina
+title: Blog
+resumo: O que mudou nos servidores, por que mudou e o que a gente aprendeu quebrando coisa.
+---
+<ul class="lista faixa">
+{% for p in site.posts %}
+<li><a href="../{{ p.url | remove_first: '/' }}"><img src="../assets/img/{{ p.imagem }}" alt="" loading="lazy"><div><h2>{{ p.title }}</h2><p>{{ p.resumo }}</p><p class="miudo">{% include data.html d=p.date %}</p></div></a></li>
+{% endfor %}
+</ul>

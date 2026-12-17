@@ -1,0 +1,1 @@
+{%- assign m = include.d | date: "%-m" | minus: 1 -%}{%- assign nomes = "janeiro,fevereiro,março,abril,maio,junho,julho,agosto,setembro,outubro,novembro,dezembro" | split: "," -%}<time datetime="{{ include.d | date: '%Y-%m-%d' }}">{{ include.d | date: "%-d" }} de {{ nomes[m] }} de {{ include.d | date: "%Y" }}</time>

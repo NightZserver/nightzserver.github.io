@@ -1,0 +1,1 @@
+{%- assign _p = page.url | remove: 'index.html' | split: '/' -%}{%- assign _n = _p | size -%}{%- if _n < 2 -%}./{%- else -%}{%- for i in (2.._n) -%}../{%- endfor -%}{%- endif -%}
