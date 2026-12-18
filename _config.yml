@@ -18,5 +18,5 @@ defaults:
   - scope: { path: "", type: posts }
     values: { layout: post }
 
-# Aviso no site. Quando os servidores abrirem, deixe assim: aviso: ""
-aviso: "Servidores em preparação. A abertura será anunciada no Discord."
+# Aviso no topo do site. Para sumir com ele, deixe assim: aviso: ""
+aviso: "Chernarus está online! Namalsk e Esseker abrem em breve. Endereço e novidades no Discord."
