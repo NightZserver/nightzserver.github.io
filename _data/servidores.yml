@@ -3,11 +3,17 @@
   nome: Chernarus
   imagem: chernarus-vila.jpg
   legenda: ""
+  pvp: ["Aeroporto NW", "Base Militar Tisy", "Base Militar Troitskoe"]
+  blackmarket: Na garagem grande da Base Militar Tisy
 - id: namalsk
   nome: Namalsk
   imagem: namalsk-gelo.jpg
   legenda: na primavera
+  pvp: ["Athena", "Sibirskiy-2119", "Aeroporto"]
+  blackmarket: Na torre do aeroporto
 - id: esseker
   nome: Esseker
   imagem: esseker-rua.jpg
   legenda: ""
+  pvp: ["Base Militar Bondstil", "Radar Kozara", "Aeroporto Adela"]
+  blackmarket: Na torre do Aeroporto Adela
