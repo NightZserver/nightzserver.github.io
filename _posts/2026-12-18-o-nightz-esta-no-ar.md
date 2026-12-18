@@ -3,7 +3,7 @@ title: O NightZ está no ar
 resumo: Chernarus abriu. Namalsk e Esseker vêm logo depois, um de cada vez.
 imagem: chernarus-vila.jpg
 alt: Vila de Chernarus vista da estrada
-date: 2026-12-18 11:00:00 -0300
+date: 2026-12-18 10:30:00 -0300
 ---
 Depois de muito teste, o primeiro servidor do NightZ está aberto para todo mundo: **Chernarus**.
 
