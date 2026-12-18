@@ -10,7 +10,7 @@ aba: mapas
 <h2 class="mao grupo-mao">Você sabia?</h2>
 <dl class="fatos">{% for h in c.historia limit: 2 %}<div><dt>{{ h.t }}</dt><dd>{{ h.x }}</dd></div>{% endfor %}</dl>
 <h2 class="mao grupo-mao">Zonas PVP</h2>
-<p>Fora delas ninguém fere outro jogador. Dentro, vale trocar tiro. No mapa do jogo elas aparecem com círculo vermelho.</p>
+<p>Fora delas ninguém fere outro jogador. Dentro, vale trocar tiro. Cada uma tem 2 km de largura e aparece com círculo vermelho no mapa do jogo.</p>
 <ul class="nomes">{% for z in s.pvp %}<li>{{ z }}</li>{% endfor %}</ul>
 <p><strong>Black Market:</strong> {{ s.blackmarket }}, dentro de uma zona PVP.</p>
 {% if site.aviso and site.aviso != "" %}{% include aviso.html %}{% else %}<p>IP, vagas e regras do servidor estão no Discord.</p>{% endif %}

@@ -1,17 +1,17 @@
 ---
 title: Zonas PVP, Black Market e o Caçador
-resumo: O NightZ continua PVE, mas agora cada mapa tem três zonas para trocar tiro. O Black Market mudou para dentro delas.
+resumo: O NightZ continua PVE, mas agora cada mapa tem zonas para trocar tiro. O Black Market mudou para dentro delas.
 imagem: arsenal.jpg
 alt: Armas sobre uma mesa
 date: 2026-12-18 00:30:00 -0300
 ---
 O NightZ continua sendo um servidor PVE. Na maior parte do mapa, nenhum jogador consegue ferir outro, nem com tiro, faca ou soco. Mas quem quer testar a mira contra gente de verdade agora tem lugar para isso.
 
-## Três zonas PVP por mapa
+## As zonas PVP
 
-As zonas ficam nas áreas militares com o melhor loot:
+Cada zona tem **2 km de largura** e fica numa área militar com o melhor loot. Chernarus tem quatro, e os outros mapas têm três:
 
-- **Chernarus:** Aeroporto NW, Base Militar Tisy e Base Militar Troitskoe
+- **Chernarus:** Aeroporto NW, Base Militar Tisy, Base Militar Troitskoe e Stary Sobor
 - **Namalsk:** Athena, Sibirskiy-2119 e o Aeroporto (vale também para Namalsk na primavera)
 - **Esseker:** Base Militar Bondstil, Radar Kozara e Aeroporto Adela
 

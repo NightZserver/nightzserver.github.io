@@ -3,7 +3,7 @@
   nome: Chernarus
   imagem: chernarus-vila.jpg
   legenda: ""
-  pvp: ["Aeroporto NW", "Base Militar Tisy", "Base Militar Troitskoe"]
+  pvp: ["Aeroporto NW", "Base Militar Tisy", "Base Militar Troitskoe", "Stary Sobor"]
   blackmarket: Na garagem grande da Base Militar Tisy
 - id: namalsk
   nome: Namalsk
